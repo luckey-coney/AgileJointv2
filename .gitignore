@@ -1,0 +1,6 @@
+/outputs/
+/local_data/
+/models/
+__pycache__/
+*.py[cod]
+*.log

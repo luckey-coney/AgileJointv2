@@ -1,0 +1,13 @@
+# Reference manifest only. This task did not install/download these packages.
+# Target: Python 3.10. CUDA wheel selection must match the eventual host.
+torch==2.1.2
+transformers==4.37.2
+tokenizers==0.15.1
+huggingface-hub==0.20.3
+accelerate==0.21.0
+sentencepiece==0.1.99
+protobuf==3.20.3
+safetensors==0.4.2
+numpy==1.26.4
+Pillow==10.4.0
+# Tests use unittest from Python's standard library.

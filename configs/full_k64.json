@@ -1,0 +1,14 @@
+{
+  "k": 64,
+  "auxiliary_depth": 2,
+  "grid_height": 24,
+  "grid_width": 24,
+  "anchors": 8,
+  "anchor_min_distance": 2,
+  "region_radius": 1,
+  "cell_size": 4,
+  "group_similarity": 0.8,
+  "lambda_q": 0.25,
+  "mu": 0.25,
+  "q_uniform_tolerance": 1e-12
+}

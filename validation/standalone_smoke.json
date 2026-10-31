@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-31",
+  "scope": "Independent temporary copy; PYTHONPATH cleared; no sibling agile_joint or model weights used",
+  "checks": [
+    {
+      "command": [
+        "verify_sources.py"
+      ],
+      "exit_code": 0,
+      "output_tail": "pected_sha256\": \"dcc12e274772c5feabb0d6c92240699b2e12264357ceb81cb103cddbbfacf7a3\",\n      \"actual_sha256\": \"dcc12e274772c5feabb0d6c92240699b2e12264357ceb81cb103cddbbfacf7a3\",\n      \"status\": \"reused\"\n    },\n    {\n      \"path\": \"tests/test_prellm.py\",\n      \"expected_sha256\": \"d8ac1c02ccdc12e226161ae0c00b545d015d85f04a82229e66f12f72df68fd08\",\n      \"actual_sha256\": \"d8ac1c02ccdc12e226161ae0c00b545d015d85f04a82229e66f12f72df68fd08\",\n      \"status\": \"reused\"\n    },\n    {\n      \"path\": \"tests/test_runtime.py\",\n      \"expected_sha256\": \"c10be9487b5e7570b771ffa459d5da3b188ab6a8fb851ae2ebd545a5bc7072c1\",\n      \"actual_sha256\": \"c10be9487b5e7570b771ffa459d5da3b188ab6a8fb851ae2ebd545a5bc7072c1\",\n      \"status\": \"reused\"\n    },\n    {\n      \"path\": \"tests/test_selection.py\",\n      \"expected_sha256\": \"585b40079266b45c2733d5e1a1231ec9e70725b9a5cfa5736312acc52fe474e7\",\n      \"actual_sha256\": \"585b40079266b45c2733d5e1a1231ec9e70725b9a5cfa5736312acc52fe474e7\",\n      \"status\": \"reused\"\n    },\n    {\n      \"path\": \"tests/test_selection_fast.py\",\n      \"expected_sha256\": \"6a71ec3008f6cb123b55dd2f723d5f4769de5f6cd7b1bf6bcce10040728fc2f0\",\n      \"actual_sha256\": \"6a71ec3008f6cb123b55dd2f723d5f4769de5f6cd7b1bf6bcce10040728fc2f0\",\n      \"status\": \"reused\"\n    },\n    {\n      \"path\": \"tests/test_vqa.py\",\n      \"expected_sha256\": \"c153b9cc67ed7307c822e4ce366973883010f9b9f585ab931d03ef3709a79d75\",\n      \"actual_sha256\": \"c153b9cc67ed7307c822e4ce366973883010f9b9f585ab931d03ef3709a79d75\",\n      \"status\": \"reused\"\n    }\n  ],\n  \"reuse_counts\": {\n    \"reused\": 41,\n    \"modified\": 5,\n    \"missing\": 0\n  }\n}\n"
+    },
+    {
+      "command": [
+        "-m",
+        "joint_pruning",
+        "inspect-config",
+        "--config",
+        "configs/full_k64.json"
+      ],
+      "exit_code": 0,
+      "output_tail": "{\n  \"k\": 64,\n  \"auxiliary_depth\": 2,\n  \"grid_height\": 24,\n  \"grid_width\": 24,\n  \"anchors\": 8,\n  \"anchor_min_distance\": 2,\n  \"region_radius\": 1,\n  \"cell_size\": 4,\n  \"group_similarity\": 0.8,\n  \"lambda_q\": 0.25,\n  \"mu\": 0.25,\n  \"q_uniform_tolerance\": 1e-12\n}\n"
+    },
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_v2_pipeline.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "output_tail": "test_full_pipeline_selects_original_tokens_and_discards_auxiliary_state (test_v2_pipeline.PipelineTests.test_full_pipeline_selects_original_tokens_and_discards_auxiliary_state) ... ok\ntest_zero_and_baseline_skip_auxiliary_and_match_tokens (test_v2_pipeline.PipelineTests.test_zero_and_baseline_skip_auxiliary_and_match_tokens) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 5.786s\n\nOK\n"
+    }
+  ]
+}

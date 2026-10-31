@@ -1,0 +1,293 @@
+test_equal_fraction_ties_follow_original_pool_order (test_allocation.AllocationTests.test_equal_fraction_ties_follow_original_pool_order) ... ok
+test_invalid_budgets_weights_and_capacity_fail_explicitly (test_allocation.AllocationTests.test_invalid_budgets_weights_and_capacity_fail_explicitly) ... ok
+test_outside_clip_respects_both_pool_capacities (test_allocation.AllocationTests.test_outside_clip_respects_both_pool_capacities) ... ok
+test_proposal_section_6_1_region_budget (test_allocation.AllocationTests.test_proposal_section_6_1_region_budget) ... ok
+test_proposal_section_6_2_quantity_changes_only_new_quotas (test_allocation.AllocationTests.test_proposal_section_6_2_quantity_changes_only_new_quotas) ... ok
+test_random_allocations_preserve_exact_budget_and_capacity (test_allocation.AllocationTests.test_random_allocations_preserve_exact_budget_and_capacity) ... ok
+test_saturation_reflows_to_remaining_capacity (test_allocation.AllocationTests.test_saturation_reflows_to_remaining_capacity) ... ok
+test_zero_and_full_budget (test_allocation.AllocationTests.test_zero_and_full_budget) ... ok
+test_zero_mass_after_saturation_uses_uniform_remaining_pools (test_allocation.AllocationTests.test_zero_mass_after_saturation_uses_uniform_remaining_pools) ... ok
+test_config_from_dict_rejects_typos (test_allocation.ConfigTests.test_config_from_dict_rejects_typos) ... ok
+test_e3_e4_share_defaults_except_variant_and_gamma (test_allocation.ConfigTests.test_e3_e4_share_defaults_except_variant_and_gamma) ... ok
+test_invalid_config_is_rejected (test_allocation.ConfigTests.test_invalid_config_is_rejected) ... ok
+test_duplicate_or_boolean_id_rejected (test_data.DataTests.test_duplicate_or_boolean_id_rejected) ... ok
+test_image_escape_rejected (test_data.DataTests.test_image_escape_rejected) ... ok
+test_legacy_question_key_is_preserved_as_question (test_data.DataTests.test_legacy_question_key_is_preserved_as_question) ... ok
+test_repeated_answer_ids_rejected_before_subset_output (test_data.DataTests.test_repeated_answer_ids_rejected_before_subset_output) ... ok
+test_vqa_mismatched_image_identity_rejected_before_output (test_data.DataTests.test_vqa_mismatched_image_identity_rejected_before_output) ... ok
+test_vqa_split_retains_official_records_and_is_deterministic (test_data.DataTests.test_vqa_split_retains_official_records_and_is_deterministic) ... ok
+test_keep_all_matches_native_prefill_attention_and_multistep_decode (test_decoder.DecoderTests.test_keep_all_matches_native_prefill_attention_and_multistep_decode) ... ok
+test_rejects_unsorted_selection_and_overlapping_question (test_decoder.DecoderTests.test_rejects_unsorted_selection_and_overlapping_question) ... ok
+test_sparse_cache_matches_native_recomputation_and_really_shrinks (test_decoder.DecoderTests.test_sparse_cache_matches_native_recomputation_and_really_shrinks) ... ok
+test_zero_layer_baseline_uses_sparse_positions_and_no_probe (test_decoder.DecoderTests.test_zero_layer_baseline_uses_sparse_positions_and_no_probe) ... ok
+test_zero_visual_budget_keeps_all_text_and_real_sparse_cache (test_decoder.DecoderTests.test_zero_visual_budget_keeps_all_text_and_real_sparse_cache) ... ok
+1/1 completed=1 failed=0
+1/1 completed=1 failed=0
+test_ablation_rejects_other_config_changes (test_experiment.ExperimentTests.test_ablation_rejects_other_config_changes) ... ok
+1/1 completed=1 failed=0
+1/1 completed=1 failed=0
+1/1 completed=1 failed=0
+1/1 completed=1 failed=0
+1/1 completed=1 failed=0
+1/1 completed=1 failed=0
+test_all_controlled_comparisons_pass (test_experiment.ExperimentTests.test_all_controlled_comparisons_pass) ... ok
+test_cli_defaults_and_rejects_layerwise (test_experiment.ExperimentTests.test_cli_defaults_and_rejects_layerwise) ... usage: python.exe -m unittest run [-h] --model-path MODEL_PATH --vision-path
+                                  VISION_PATH --questions QUESTIONS --images
+                                  IMAGES --config CONFIG --output-dir
+                                  OUTPUT_DIR [--method {joint,agile64}]
+                                  [--execution {prellm}]
+                                  [--selector-backend {global}]
+                                  [--device DEVICE]
+                                  [--max-new-tokens MAX_NEW_TOKENS]
+                                  [--prompt-suffix PROMPT_SUFFIX]
+                                  [--warmup WARMUP] [--seed SEED]
+python.exe -m unittest run: error: argument --execution: invalid choice: 'layerwise' (choose from prellm)
+ok
+1/1 completed=0 failed=1
+test_invalid_main_cache_is_rejected_before_saving_prediction (test_experiment.ExperimentTests.test_invalid_main_cache_is_rejected_before_saving_prediction) ... ok
+1/3 completed=1 failed=0
+2/3 completed=1 failed=1
+3/3 completed=2 failed=1
+test_missing_image_is_failed_and_next_question_runs (test_experiment.ExperimentTests.test_missing_image_is_failed_and_next_question_runs) ... ok
+test_model_failure_preserves_manifest (test_experiment.ExperimentTests.test_model_failure_preserves_manifest) ... ok
+1/1 completed=1 failed=0
+1/1 completed=1 failed=0
+test_rejects_corrupted_main_audits_even_when_both_agree (test_experiment.ExperimentTests.test_rejects_corrupted_main_audits_even_when_both_agree) ... ok
+1/1 completed=1 failed=0
+1/1 completed=1 failed=0
+test_rejects_corrupted_protocol_and_incomplete_runs (test_experiment.ExperimentTests.test_rejects_corrupted_protocol_and_incomplete_runs) ... ok
+test_rejects_legacy_and_unknown_backend_before_output (test_experiment.ExperimentTests.test_rejects_legacy_and_unknown_backend_before_output) ... ok
+1/1 completed=1 failed=0
+test_success_records_v3_and_backend_and_refuses_overwrite (test_experiment.ExperimentTests.test_success_records_v3_and_backend_and_refuses_overwrite) ... ok
+1/1 completed=1 failed=0
+1/1 completed=1 failed=0
+test_zero_requires_identical_ids_even_when_text_same (test_experiment.ExperimentTests.test_zero_requires_identical_ids_even_when_text_same) ... ok
+test_bad_shapes_and_nonfinite_primary_inputs_raise (test_global_selection.GlobalSelectionTests.test_bad_shapes_and_nonfinite_primary_inputs_raise) ... ok
+test_config_roundtrip_unknown_and_invalid (test_global_selection.GlobalSelectionTests.test_config_roundtrip_unknown_and_invalid) ... ok
+test_dynamic_loop_matches_independent_scalar_oracle (test_global_selection.GlobalSelectionTests.test_dynamic_loop_matches_independent_scalar_oracle) ... ok
+test_exhausted_alive_backfills_unique_and_updates_demand (test_global_selection.GlobalSelectionTests.test_exhausted_alive_backfills_unique_and_updates_demand) ... ok
+test_global_question_priority_can_promote_low_salience (test_global_selection.GlobalSelectionTests.test_global_question_priority_can_promote_low_salience) ... ok
+test_input_not_mutated (test_global_selection.GlobalSelectionTests.test_input_not_mutated) ... ok
+test_residual_decreases_and_exact_formula (test_global_selection.GlobalSelectionTests.test_residual_decreases_and_exact_formula) ... ok
+test_uniform_or_invalid_question_exact_official (test_global_selection.GlobalSelectionTests.test_uniform_or_invalid_question_exact_official) ... ok
+test_zero_and_full_budget (test_global_selection.GlobalSelectionTests.test_zero_and_full_budget) ... ok
+test_zero_weights_exact_official_even_ties (test_global_selection.GlobalSelectionTests.test_zero_weights_exact_official_even_ties) ... ok
+test_backfill_preserves_budget_when_all_features_are_similar (test_outside_selection.OutsideSelectionTests.test_backfill_preserves_budget_when_all_features_are_similar) ... ok
+test_default_topk_and_invalid_policy (test_outside_selection.OutsideSelectionTests.test_default_topk_and_invalid_policy) ... ok
+test_outside_checks_region_and_earlier_outside_selections (test_outside_selection.OutsideSelectionTests.test_outside_checks_region_and_earlier_outside_selections) ... ok
+test_runtime_reuses_original_loader (test_prellm.ImportTests.test_runtime_reuses_original_loader) ... ok
+test_auxiliary_matches_old_capture_and_preserves_original_input (test_prellm.PreLLMTests.test_auxiliary_matches_old_capture_and_preserves_original_input) ... ok
+test_eos_is_counted_and_native_hooks_are_removed (test_prellm.PreLLMTests.test_eos_is_counted_and_native_hooks_are_removed) ... ok
+test_final_auxiliary_layer_only_computes_qk (test_prellm.PreLLMTests.test_final_auxiliary_layer_only_computes_qk) ... ok
+test_gather_uses_original_embeddings_and_keeps_all_text (test_prellm.PreLLMTests.test_gather_uses_original_embeddings_and_keeps_all_text) ... ok
+test_native_generation_bypasses_image_wrapper_and_cleans_hooks_on_failure (test_prellm.PreLLMTests.test_native_generation_bypasses_image_wrapper_and_cleans_hooks_on_failure) ... ok
+test_same_selection_matches_native_logits_ids_and_starts_with_empty_cache (test_prellm.PreLLMTests.test_same_selection_matches_native_logits_ids_and_starts_with_empty_cache) ... ok
+test_equal_size_weights_have_distinct_fingerprints (test_runtime.InputContractTests.test_equal_size_weights_have_distinct_fingerprints) ... ok
+test_fingerprint_matches_loader_safetensors_precedence (test_runtime.InputContractTests.test_fingerprint_matches_loader_safetensors_precedence) ... ok
+test_hub_identifiers_and_absent_local_weights_fail_before_loading (test_runtime.InputContractTests.test_hub_identifiers_and_absent_local_weights_fail_before_loading) ... ok
+test_loading_missing_weights_are_not_silently_random (test_runtime.InputContractTests.test_loading_missing_weights_are_not_silently_random) ... ok
+test_preflight_reports_missing_dependencies_without_loading (test_runtime.InputContractTests.test_preflight_reports_missing_dependencies_without_loading) ... ok
+test_prompt_queries_are_original_question_even_when_suffix_is_long (test_runtime.InputContractTests.test_prompt_queries_are_original_question_even_when_suffix_is_long) ... ok
+test_question_span_excludes_suffix_and_boundary_crossing_token (test_runtime.InputContractTests.test_question_span_excludes_suffix_and_boundary_crossing_token) ... ok
+test_structural_clip_pair_mismatch_is_rejected (test_runtime.InputContractTests.test_structural_clip_pair_mismatch_is_rejected) ... ok
+test_weight_index_rejects_missing_shards_and_directory_escape (test_runtime.InputContractTests.test_weight_index_rejects_missing_shards_and_directory_escape) ... ok
+test_e0_uses_question_scores_and_stable_ties (test_selection.SelectionTests.test_e0_uses_question_scores_and_stable_ties) ... ok
+test_e2_protects_text_without_grouping_or_visual_peak_protection (test_selection.SelectionTests.test_e2_protects_text_without_grouping_or_visual_peak_protection) ... ok
+test_e3_and_e4_share_regions_groups_and_protection (test_selection.SelectionTests.test_e3_and_e4_share_regions_groups_and_protection) ... ok
+test_empty_and_full_regions_skip_group_and_peak_work (test_selection.SelectionTests.test_empty_and_full_regions_skip_group_and_peak_work) ... ok
+test_example_6_1_full_selector_keeps_5_4_3_and_restores_order (test_selection.SelectionTests.test_example_6_1_full_selector_keeps_5_4_3_and_restores_order) ... ok
+test_example_6_2_runs_through_allocation_protection_and_group_selection (test_selection.SelectionTests.test_example_6_2_runs_through_allocation_protection_and_group_selection) ... ok
+test_invalid_grid_budget_and_shapes_fail_explicitly (test_selection.SelectionTests.test_invalid_grid_budget_and_shapes_fail_explicitly) ... ok
+test_invalid_salience_is_sanitized_for_safe_fixed_budget_fallback (test_selection.SelectionTests.test_invalid_salience_is_sanitized_for_safe_fixed_budget_fallback) ... ok
+test_local_dedup_keeps_distant_evidence_then_backfills_by_salience (test_selection.SelectionTests.test_local_dedup_keeps_distant_evidence_then_backfills_by_salience) ... ok
+test_random_small_grids_conserve_global_region_and_group_budgets (test_selection.SelectionTests.test_random_small_grids_conserve_global_region_and_group_budgets) ... ok
+test_text_anchor_and_visual_peak_charge_one_budget (test_selection.SelectionTests.test_text_anchor_and_visual_peak_charge_one_budget) ... ok
+test_text_has_priority_over_higher_salience_peak_when_protection_full (test_selection.SelectionTests.test_text_has_priority_over_higher_salience_peak_when_protection_full) ... ok
+test_uniform_salience_disables_uninformative_quantity_bonus (test_selection.SelectionTests.test_uniform_salience_disables_uninformative_quantity_bonus) ... ok
+test_unreliable_question_scores_fall_back_to_visual_topk (test_selection.SelectionTests.test_unreliable_question_scores_fall_back_to_visual_topk) ... ok
+test_zero_and_full_budgets_skip_spatial_selection (test_selection.SelectionTests.test_zero_and_full_budgets_skip_spatial_selection) ... ok
+test_zero_and_nan_features_fall_back_without_undefined_cosine (test_selection.SelectionTests.test_zero_and_nan_features_fall_back_without_undefined_cosine) ... ok
+test_grid_does_not_wrap_rows_or_connect_diagonals (test_selection.SpatialTests.test_grid_does_not_wrap_rows_or_connect_diagonals) ... ok
+test_groups_keep_global_cells_irregular_masks_and_isolated_tokens (test_selection.SpatialTests.test_groups_keep_global_cells_irregular_masks_and_isolated_tokens) ... ok
+test_original_aar_and_spread_anchors_match_proposal_example (test_selection.SpatialTests.test_original_aar_and_spread_anchors_match_proposal_example) ... ok
+test_peak_plateau_has_one_stable_representative_and_nms (test_selection.SpatialTests.test_peak_plateau_has_one_stable_representative_and_nms) ... ok
+test_spread_anchors_may_use_fewer_without_relaxing_spacing (test_selection.SpatialTests.test_spread_anchors_may_use_fewer_without_relaxing_spacing) ... ok
+test_dedup_threshold_at_reference_value_and_adjacent_floats (test_selection_fast.FastSelectionTests.test_dedup_threshold_at_reference_value_and_adjacent_floats) ... ok
+test_default_remains_reference_and_unknown_backend_is_rejected (test_selection_fast.FastSelectionTests.test_default_remains_reference_and_unknown_backend_is_rejected) ... ok
+test_finite_extreme_scales_and_nonarray_numeric_inputs (test_selection_fast.FastSelectionTests.test_finite_extreme_scales_and_nonarray_numeric_inputs) ... ok
+test_group_threshold_at_reference_value_and_adjacent_floats (test_selection_fast.FastSelectionTests.test_group_threshold_at_reference_value_and_adjacent_floats) ... ok
+test_invalid_features_scores_and_relevance_use_same_fallback (test_selection_fast.FastSelectionTests.test_invalid_features_scores_and_relevance_use_same_fallback) ... ok
+test_opposite_identical_and_orthogonal_rows_at_endpoint_thresholds (test_selection_fast.FastSelectionTests.test_opposite_identical_and_orthogonal_rows_at_endpoint_thresholds) ... ok
+test_random_grids_variants_and_budgets_have_identical_diagnostics (test_selection_fast.FastSelectionTests.test_random_grids_variants_and_budgets_have_identical_diagnostics) ... ok
+test_real_feature_shape_and_noncontiguous_packed_input (test_selection_fast.FastSelectionTests.test_real_feature_shape_and_noncontiguous_packed_input) ... ok
+test_similar_groups_ties_quantity_and_backfill_are_preserved (test_selection_fast.FastSelectionTests.test_similar_groups_ties_quantity_and_backfill_are_preserved) ... ok
+test_structural_errors_preserve_exception_type_and_message (test_selection_fast.FastSelectionTests.test_structural_errors_preserve_exception_type_and_message) ... ok
+test_changed_or_missing_upstream_is_rejected (test_sources.SourceAuditTests.test_changed_or_missing_upstream_is_rejected) ... ok
+test_distributed_upstream_snapshot_matches (test_sources.SourceAuditTests.test_distributed_upstream_snapshot_matches) ... ok
+test_local_modifications_are_reported_not_rejected (test_sources.SourceAuditTests.test_local_modifications_are_reported_not_rejected) ... ok
+test_manifest_cannot_escape_project (test_sources.SourceAuditTests.test_manifest_cannot_escape_project) ... ok
+运行 baseline；日志：C:\Users\Lenovo\AppData\Local\Temp\tmphx10gd3d\output\logs\baseline.log
+test_child_failure_stops_suite_and_preserves_failed_manifest (test_suite.SuiteTests.test_child_failure_stops_suite_and_preserves_failed_manifest) ... 实验组停止：Command '['fake']' returned non-zero exit status 1.；查看 C:\Users\Lenovo\AppData\Local\Temp\tmphx10gd3d\output\logs
+ok
+test_partial_scoring_arguments_fail_before_outputs (test_suite.SuiteTests.test_partial_scoring_arguments_fail_before_outputs) ... usage: python.exe -m unittest [-h] --model-path MODEL_PATH --vision-path
+                              VISION_PATH --questions QUESTIONS --images
+                              IMAGES --output-dir OUTPUT_DIR [--device DEVICE]
+                              [--max-new-tokens MAX_NEW_TOKENS]
+                              [--warmup WARMUP] [--seed SEED]
+                              [--prompt-suffix PROMPT_SUFFIX]
+                              [--official-questions OFFICIAL_QUESTIONS]
+                              [--annotations ANNOTATIONS]
+python.exe -m unittest: error: --official-questions 和 --annotations 必须同时提供
+ok
+test_real_official_scoring_feeds_paired_quality_and_detects_changed_predictions (test_suite.SuiteTests.test_real_official_scoring_feeds_paired_quality_and_detects_changed_predictions) ... E:\Research_papers\experiments\agile_jointv2\joint_pruning\vqa.py:34: DeprecationWarning: lib2to3 package is deprecated and may not be able to parse Python 3.10+
+  from lib2to3.refactor import RefactoringTool
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonEvaluationTools\vqaEvaluation\vqaEval.py:62: SyntaxWarning: invalid escape sequence '\d'
+  self.periodStrip  = re.compile("(?!<=\d)(\.)(?!\d)")
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonEvaluationTools\vqaEvaluation\vqaEval.py:63: SyntaxWarning: invalid escape sequence '\d'
+  self.commaStrip   = re.compile("(\d)(\,)(\d)")
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:38: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  time_t = datetime.datetime.utcnow()
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:39: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp32g7u56f\\a.json' mode='r' encoding='cp65001'>
+  dataset = json.load(open(annotation_file, 'r'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:40: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp32g7u56f\\q.json' mode='r' encoding='cp65001'>
+  questions = json.load(open(question_file, 'r'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:41: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print datetime.datetime.utcnow() - time_t
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:152: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp32g7u56f\\q.json' mode='r' encoding='cp65001'>
+  res.questions = json.load(open(quesFile))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:160: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  time_t = datetime.datetime.utcnow()
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:161: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp32g7u56f\\baseline\\score\\predictions.official.json' mode='r' encoding='cp65001'>
+  anns    = json.load(open(resFile))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:174: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print 'DONE (t=%0.2fs)'%((datetime.datetime.utcnow() - time_t).total_seconds())
+loading VQA annotations and questions into memory...
+0:00:00.002568
+creating index...
+index created!
+Loading and preparing results...     
+DONE (t=0.00s)
+creating index...
+index created!
+computing accuracy
+
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonEvaluationTools\vqaEvaluation\vqaEval.py:62: SyntaxWarning: invalid escape sequence '\d'
+  self.periodStrip  = re.compile("(?!<=\d)(\.)(?!\d)")
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonEvaluationTools\vqaEvaluation\vqaEval.py:63: SyntaxWarning: invalid escape sequence '\d'
+  self.commaStrip   = re.compile("(\d)(\,)(\d)")
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:38: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  time_t = datetime.datetime.utcnow()
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:39: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp32g7u56f\\a.json' mode='r' encoding='cp65001'>
+  dataset = json.load(open(annotation_file, 'r'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:40: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp32g7u56f\\q.json' mode='r' encoding='cp65001'>
+  questions = json.load(open(question_file, 'r'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:41: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print datetime.datetime.utcnow() - time_t
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:152: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp32g7u56f\\q.json' mode='r' encoding='cp65001'>
+  res.questions = json.load(open(quesFile))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:160: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  time_t = datetime.datetime.utcnow()
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:161: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp32g7u56f\\full\\score\\predictions.official.json' mode='r' encoding='cp65001'>
+  anns    = json.load(open(resFile))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:174: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print 'DONE (t=%0.2fs)'%((datetime.datetime.utcnow() - time_t).total_seconds())
+Finshed Percent: [--------------------] 0% Done computing accuracy
+loading VQA annotations and questions into memory...
+0:00:00
+creating index...
+index created!
+Loading and preparing results...     
+DONE (t=0.00s)
+creating index...
+index created!
+computing accuracy
+
+ok
+test_scoring_preflight_rejects_question_and_reference_mismatch (test_suite.SuiteTests.test_scoring_preflight_rejects_question_and_reference_mismatch) ... ok
+Finshed Percent: [--------------------] 0% Done computing accuracy
+运行 baseline；日志：C:\Users\Lenovo\AppData\Local\Temp\tmpsg11vndg\output\logs\baseline.log
+运行 zero；日志：C:\Users\Lenovo\AppData\Local\Temp\tmpsg11vndg\output\logs\zero.log
+运行 question；日志：C:\Users\Lenovo\AppData\Local\Temp\tmpsg11vndg\output\logs\question.log
+运行 full；日志：C:\Users\Lenovo\AppData\Local\Temp\tmpsg11vndg\output\logs\full.log
+运行 compare_zero；日志：C:\Users\Lenovo\AppData\Local\Temp\tmpsg11vndg\output\logs\compare_zero.log
+运行 compare_question；日志：C:\Users\Lenovo\AppData\Local\Temp\tmpsg11vndg\output\logs\compare_question.log
+运行 compare_residual；日志：C:\Users\Lenovo\AppData\Local\Temp\tmpsg11vndg\output\logs\compare_residual.log
+运行 compare_methods；日志：C:\Users\Lenovo\AppData\Local\Temp\tmpsg11vndg\output\logs\compare_methods.log
+test_success_runs_four_methods_and_four_comparisons_serially (test_suite.SuiteTests.test_success_runs_four_methods_and_four_comparisons_serially) ... ok
+test_full_pipeline_selects_original_tokens_and_discards_auxiliary_state (test_v2_pipeline.PipelineTests.test_full_pipeline_selects_original_tokens_and_discards_auxiliary_state) ... ok
+test_zero_and_baseline_skip_auxiliary_and_match_tokens (test_v2_pipeline.PipelineTests.test_zero_and_baseline_skip_auxiliary_and_match_tokens) ... ok
+test_incomplete_duplicate_or_boolean_predictions_rejected (test_vqa.VQATests.test_incomplete_duplicate_or_boolean_predictions_rejected) ... ok
+test_official_file_pipeline_and_annotation_id_guard (test_vqa.VQATests.test_official_file_pipeline_and_annotation_id_guard) ... E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonEvaluationTools\vqaEvaluation\vqaEval.py:62: SyntaxWarning: invalid escape sequence '\d'
+  self.periodStrip  = re.compile("(?!<=\d)(\.)(?!\d)")
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonEvaluationTools\vqaEvaluation\vqaEval.py:63: SyntaxWarning: invalid escape sequence '\d'
+  self.commaStrip   = re.compile("(\d)(\,)(\d)")
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:38: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  time_t = datetime.datetime.utcnow()
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:39: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp_gjr59l3\\a.json' mode='r' encoding='cp65001'>
+  dataset = json.load(open(annotation_file, 'r'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:40: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp_gjr59l3\\q.json' mode='r' encoding='cp65001'>
+  questions = json.load(open(question_file, 'r'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:41: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print datetime.datetime.utcnow() - time_t
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:152: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp_gjr59l3\\q.json' mode='r' encoding='cp65001'>
+  res.questions = json.load(open(quesFile))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:160: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  time_t = datetime.datetime.utcnow()
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:161: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp_gjr59l3\\valid\\predictions.official.json' mode='r' encoding='cp65001'>
+  anns    = json.load(open(resFile))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonHelperTools\vqaTools\vqa.py:174: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  print 'DONE (t=%0.2fs)'%((datetime.datetime.utcnow() - time_t).total_seconds())
+loading VQA annotations and questions into memory...
+0:00:00
+creating index...
+index created!
+Loading and preparing results...     
+DONE (t=0.00s)
+creating index...
+index created!
+computing accuracy
+
+ok
+test_publisher_leave_one_out_formula (test_vqa.VQATests.test_publisher_leave_one_out_formula) ... E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonEvaluationTools\vqaEvaluation\vqaEval.py:62: SyntaxWarning: invalid escape sequence '\d'
+  self.periodStrip  = re.compile("(?!<=\d)(\.)(?!\d)")
+E:\Research_papers\experiments\agile_jointv2\third_party\vqa\PythonEvaluationTools\vqaEvaluation\vqaEval.py:63: SyntaxWarning: invalid escape sequence '\d'
+  self.commaStrip   = re.compile("(\d)(\,)(\d)")
+Finshed Percent: [--------------------] 0% Done computing accuracy
+computing accuracy
+
+Finshed Percent: [--------------------] 0% Done computing accuracy
+computing accuracy
+
+Finshed Percent: [--------------------] 0% Done computing accuracy
+computing accuracy
+
+Finshed Percent: [--------------------] 0% Done computing accuracy
+computing accuracy
+
+Finshed Percent: [--------------------] 0% Done computing accuracy
+computing accuracy
+
+Finshed Percent: [--------------------] 0% Done computing accuracy
+computing accuracy
+
+ok
+test_publisher_normalization (test_vqa.VQATests.test_publisher_normalization) ... ok
+test_raw_predictions_are_not_extracted_from_reference (test_vqa.VQATests.test_raw_predictions_are_not_extracted_from_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 110 tests in 5.328s
+
+OK
+Finshed Percent: [--------------------] 0% Done computing accuracy

@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-10-30",
+  "scope": "Source acquisition and static source review only; no dependency installation, model/data download, or model execution in the acquisition audit",
+  "route": {
+    "preferred": "agent-reach references/dev.md: gh",
+    "fallback_reason": "gh executable unavailable in PATH and standard installation locations; no installation performed",
+    "used": "unauthenticated GitHub REST commit/tree/blob API and official raw.githubusercontent.com fixed-commit source URLs"
+  },
+  "upstream_verification": {
+    "agilepruner_commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+    "agilepruner_tree": "f881db84d065541df7ed3b6c6dca8b20c41b64cf",
+    "official_commit_api": "https://api.github.com/repos/cvsp-lab/AgilePruner/commits/6829283ded10bdec58361512a32676c71bbd17d3",
+    "official_tree_api": "https://api.github.com/repos/cvsp-lab/AgilePruner/git/trees/6829283ded10bdec58361512a32676c71bbd17d3?recursive=1",
+    "tree_truncated": false,
+    "agilepruner_files_matched": 9
+  },
+  "sources": [
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "LICENSE",
+      "vendored_path": "third_party/agilepruner/LICENSE",
+      "url": "https://github.com/cvsp-lab/AgilePruner/blob/6829283ded10bdec58361512a32676c71bbd17d3/LICENSE",
+      "git_blob_sha": "c89e8bd3e68bef3258c76f45298beab50490d889",
+      "sha256": "76f528bbaa356129e48b685cd89825a8378aa76b5009a34c43bc1a637fb51f66",
+      "bytes": 10799,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "copied existing local snapshot; byte-level git blob hash matched official fixed-commit GitHub tree on checked date",
+      "runtime_usage": "license"
+    },
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "llava/constants.py",
+      "vendored_path": "third_party/agilepruner/llava/constants.py",
+      "url": "https://github.com/cvsp-lab/AgilePruner/blob/6829283ded10bdec58361512a32676c71bbd17d3/llava/constants.py",
+      "git_blob_sha": "374be090510b302de9882d880c755787a8eafe11",
+      "sha256": "05caa532060f61b30cada5ba23da0f4bf640c898298913f768653583482e5901",
+      "bytes": 335,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "copied existing local snapshot; byte-level git blob hash matched official fixed-commit GitHub tree on checked date",
+      "runtime_usage": "runtime source"
+    },
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "llava/conversation.py",
+      "vendored_path": "third_party/agilepruner/llava/conversation.py",
+      "url": "https://github.com/cvsp-lab/AgilePruner/blob/6829283ded10bdec58361512a32676c71bbd17d3/llava/conversation.py",
+      "git_blob_sha": "00c56867dd1fd88094df9556f3d1c57e71a7ada8",
+      "sha256": "5afd26fa231082cb6fdc100c3887d663f72d8c99a93dcdd285dac303ca72e45c",
+      "bytes": 15022,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "copied existing local snapshot; byte-level git blob hash matched official fixed-commit GitHub tree on checked date",
+      "runtime_usage": "runtime source"
+    },
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "llava/mm_utils.py",
+      "vendored_path": "third_party/agilepruner/llava/mm_utils.py",
+      "url": "https://github.com/cvsp-lab/AgilePruner/blob/6829283ded10bdec58361512a32676c71bbd17d3/llava/mm_utils.py",
+      "git_blob_sha": "69ebf52481527bedd1b66ce5e171454f8fff3eeb",
+      "sha256": "09020b24255bb5293af3a801f8063f45810bb5f4d6062714e8a5579cfb1402bc",
+      "bytes": 9228,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "copied existing local snapshot; byte-level git blob hash matched official fixed-commit GitHub tree on checked date",
+      "runtime_usage": "runtime source"
+    },
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "llava/model/language_model/llava_llama.py",
+      "vendored_path": "third_party/agilepruner/llava/model/language_model/llava_llama.py",
+      "url": "https://github.com/cvsp-lab/AgilePruner/blob/6829283ded10bdec58361512a32676c71bbd17d3/llava/model/language_model/llava_llama.py",
+      "git_blob_sha": "2388215edf9a83aa99f7c0a61b7382c3d7c4ce83",
+      "sha256": "b3f8a03e27da8b1686b80e924da75bbfe37be8e3e7a1c5a8d25174adaf9dc057",
+      "bytes": 5735,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "copied existing local snapshot; byte-level git blob hash matched official fixed-commit GitHub tree on checked date",
+      "runtime_usage": "runtime source"
+    },
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "llava/model/llava_arch.py",
+      "vendored_path": "third_party/agilepruner/llava/model/llava_arch.py",
+      "url": "https://github.com/cvsp-lab/AgilePruner/blob/6829283ded10bdec58361512a32676c71bbd17d3/llava/model/llava_arch.py",
+      "git_blob_sha": "0c42e844e3b7a20d3b4609cbcc1cf18151e1180d",
+      "sha256": "76c094f3e86370300053b151c19d3d76e5a54ba0faa83fcd98dace3d6f5c47d9",
+      "bytes": 25035,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "copied existing local snapshot; byte-level git blob hash matched official fixed-commit GitHub tree on checked date",
+      "runtime_usage": "runtime source"
+    },
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "llava/model/multimodal_encoder/builder.py",
+      "vendored_path": "third_party/agilepruner/llava/model/multimodal_encoder/builder.py",
+      "url": "https://github.com/cvsp-lab/AgilePruner/blob/6829283ded10bdec58361512a32676c71bbd17d3/llava/model/multimodal_encoder/builder.py",
+      "git_blob_sha": "29f63a26d5a4485a64bf235391d0f7593a96f3b6",
+      "sha256": "cfd991512d808afd8fb0639b9231dd768da1c8ab800c7539c8ed1545b7b25f76",
+      "bytes": 748,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "copied existing local snapshot; byte-level git blob hash matched official fixed-commit GitHub tree on checked date",
+      "runtime_usage": "runtime source"
+    },
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "llava/model/multimodal_encoder/clip_encoder.py",
+      "vendored_path": "third_party/agilepruner/llava/model/multimodal_encoder/clip_encoder.py",
+      "url": "https://github.com/cvsp-lab/AgilePruner/blob/6829283ded10bdec58361512a32676c71bbd17d3/llava/model/multimodal_encoder/clip_encoder.py",
+      "git_blob_sha": "c4f1bb1ea6d39ae0ff0508c98a14e50050974296",
+      "sha256": "3cf9e66d7ef49299287443142d5a49311ae38276dd7a7db67af77aeada5434ba",
+      "bytes": 6378,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "copied existing local snapshot; byte-level git blob hash matched official fixed-commit GitHub tree on checked date",
+      "runtime_usage": "runtime source"
+    },
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "llava/model/multimodal_projector/builder.py",
+      "vendored_path": "third_party/agilepruner/llava/model/multimodal_projector/builder.py",
+      "url": "https://github.com/cvsp-lab/AgilePruner/blob/6829283ded10bdec58361512a32676c71bbd17d3/llava/model/multimodal_projector/builder.py",
+      "git_blob_sha": "31cd4f48e6055cd6d00a162af30b1c8139e26b57",
+      "sha256": "19f127682ffad6a7bb71a35fc7a463dbb3eb76594180ba54931bee02331a0bd9",
+      "bytes": 1437,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "copied existing local snapshot; byte-level git blob hash matched official fixed-commit GitHub tree on checked date",
+      "runtime_usage": "runtime source"
+    },
+    {
+      "repository": "GT-Vision-Lab/VQA",
+      "commit": "a013f0043c1e2cdc995922dfe257f7149aa9af06",
+      "path": "PythonHelperTools/vqaTools/vqa.py",
+      "vendored_path": "third_party/vqa/PythonHelperTools/vqaTools/vqa.py",
+      "url": "https://raw.githubusercontent.com/GT-Vision-Lab/VQA/a013f0043c1e2cdc995922dfe257f7149aa9af06/PythonHelperTools/vqaTools/vqa.py",
+      "git_blob_sha": "fa0abeb31c5f3b62b5be6655cc2ec0ee7b5d5f86",
+      "sha256": "1b468129016f56e7c5050b0c2c02591e61d5f29860e8fedeffaff638b8232fae",
+      "bytes": 7157,
+      "license": "BSD-2-Clause; full original text in third_party/vqa/license.txt",
+      "modification": "none",
+      "acquisition": "official raw source at fixed commit; byte-level Git blob hash matched official tree",
+      "runtime_usage": "official evaluation source; Python 2 print/indent converted only in memory by local loader"
+    },
+    {
+      "repository": "GT-Vision-Lab/VQA",
+      "commit": "a013f0043c1e2cdc995922dfe257f7149aa9af06",
+      "path": "PythonEvaluationTools/vqaEvaluation/vqaEval.py",
+      "vendored_path": "third_party/vqa/PythonEvaluationTools/vqaEvaluation/vqaEval.py",
+      "url": "https://raw.githubusercontent.com/GT-Vision-Lab/VQA/a013f0043c1e2cdc995922dfe257f7149aa9af06/PythonEvaluationTools/vqaEvaluation/vqaEval.py",
+      "git_blob_sha": "e4ff7887d53195f12856ab1e9087e69abe2e75c8",
+      "sha256": "f08edfcad5be0112500993e245c706b6cb928eadebe203f89f838e5e0d04bec8",
+      "bytes": 8428,
+      "license": "BSD-2-Clause; full original text in third_party/vqa/license.txt",
+      "modification": "none",
+      "acquisition": "official raw source at fixed commit; byte-level Git blob hash matched official tree",
+      "runtime_usage": "official evaluation source; Python 2 print/indent converted only in memory by local loader"
+    },
+    {
+      "repository": "GT-Vision-Lab/VQA",
+      "commit": "a013f0043c1e2cdc995922dfe257f7149aa9af06",
+      "path": "license.txt",
+      "vendored_path": "third_party/vqa/license.txt",
+      "url": "https://raw.githubusercontent.com/GT-Vision-Lab/VQA/a013f0043c1e2cdc995922dfe257f7149aa9af06/license.txt",
+      "git_blob_sha": "f87c06bb4f439b09dec29988b9b23c5995d0e7d4",
+      "sha256": "4bf86fe8b104b69fc72caaa095b2fff4bade0d3d9a7970c6a5fd01fb736cad04",
+      "bytes": 1521,
+      "license": "BSD-2-Clause; full original text in third_party/vqa/license.txt",
+      "modification": "none",
+      "acquisition": "official raw source at fixed commit; byte-level Git blob hash matched official tree",
+      "runtime_usage": "license"
+    },
+    {
+      "repository": "cvsp-lab/AgilePruner",
+      "commit": "6829283ded10bdec58361512a32676c71bbd17d3",
+      "path": "llava/eval/m4c_evaluator.py",
+      "vendored_path": "third_party/agilepruner/llava/eval/m4c_evaluator.py",
+      "url": "https://raw.githubusercontent.com/cvsp-lab/AgilePruner/6829283ded10bdec58361512a32676c71bbd17d3/llava/eval/m4c_evaluator.py",
+      "git_blob_sha": "e30e958da061a4f0a0bfe34b12d2fcaeba7ff2f4",
+      "sha256": "8b49e1033e29d551c0bdd86d9149e2b54370e4cd17e52176ac9061b3521f0774",
+      "bytes": 10265,
+      "license": "AgilePruner repository Apache-2.0; cited Facebook/Pythia-origin processor BSD-3-Clause notice retained at third_party/licenses/MMF-BSD-3-Clause.txt",
+      "modification": "none",
+      "acquisition": "official raw source at fixed commit",
+      "runtime_usage": "EvalAIAnswerProcessor submission normalization"
+    },
+    {
+      "repository": "facebookresearch/mmf",
+      "commit": "c46b3b3391275b4181567db80943473a89ab98ab",
+      "path": "LICENSE",
+      "vendored_path": "third_party/licenses/MMF-BSD-3-Clause.txt",
+      "url": "https://raw.githubusercontent.com/facebookresearch/mmf/c46b3b3391275b4181567db80943473a89ab98ab/LICENSE",
+      "git_blob_sha": "4dc475312c0cbb94487c5ccfdf6265d3c19805d5",
+      "sha256": "b01d9f9a20551510047633f06638f83521c58519f4b95cdd2a87ec6a4eb66779",
+      "bytes": 1533,
+      "license": "BSD-3-Clause",
+      "modification": "none",
+      "acquisition": "official raw license at the source commit cited in AgilePruner m4c_evaluator.py",
+      "runtime_usage": "license for Facebook/Pythia-origin answer processor"
+    }
+  ],
+  "local_package_initializers": [
+    {
+      "path": "third_party/agilepruner/llava/__init__.py",
+      "provenance": "local Llama-only package initializer reused from experiments/v2_demo",
+      "sha256": "2703d5ecbce78e6ef47ba24e8baa3e6c8469f257f1af5d865f66d3cfdd841dd8",
+      "git_blob_sha": "a165902e3e09aacb871a86703cd322f973faf4b7",
+      "license": "Apache-2.0",
+      "modification": "local package marker, not claimed as unchanged upstream source"
+    },
+    {
+      "path": "third_party/agilepruner/llava/model/__init__.py",
+      "provenance": "local Llama-only package initializer reused from experiments/v2_demo",
+      "sha256": "02bd90e6d869b4c0880a63150c4622ea10cc15ddf2ce42b25282b8af5421b4ea",
+      "git_blob_sha": "713e1fab0ea4c1a67702cd5d4ccf799bec2cd26f",
+      "license": "Apache-2.0",
+      "modification": "upstream initializer adapted to import only supported Llama classes"
+    },
+    {
+      "path": "third_party/agilepruner/llava/model/language_model/__init__.py",
+      "provenance": "local Llama-only package initializer reused from experiments/v2_demo",
+      "sha256": "98ae0bdba583fa69787437d315fe7f76b072a07222fa41e27bc0e6e548100c34",
+      "git_blob_sha": "cb4c3ce1803d9fb1e265cfb1ae05b4f350640fc0",
+      "license": "Apache-2.0",
+      "modification": "local package marker, not claimed as unchanged upstream source"
+    },
+    {
+      "path": "third_party/agilepruner/llava/model/multimodal_encoder/__init__.py",
+      "provenance": "local Llama-only package initializer reused from experiments/v2_demo",
+      "sha256": "89af106041f9733ef07c91a1ae0dd2df746a11c49a4ed6b8222b77175ddab849",
+      "git_blob_sha": "26e5d867807e08469be2285649313fca4fa51330",
+      "license": "Apache-2.0",
+      "modification": "local package marker, not claimed as unchanged upstream source"
+    },
+    {
+      "path": "third_party/agilepruner/llava/model/multimodal_projector/__init__.py",
+      "provenance": "local Llama-only package initializer reused from experiments/v2_demo",
+      "sha256": "e6b2003ca2987eb58e0849dd22ba8bd9f9c01cc80e0c38384b28e7a0677dc9ea",
+      "git_blob_sha": "e4185729079b08da4a08c402648810a74ec5c6d9",
+      "license": "Apache-2.0",
+      "modification": "local package marker, not claimed as unchanged upstream source"
+    }
+  ],
+  "reference_only_files": [
+    {
+      "repository": "huggingface/transformers",
+      "commit": "345b9b1a6a308a1fa6559251eb33ead2211240ac",
+      "tag": "v4.37.2",
+      "path": "src/transformers/models/llama/modeling_llama.py",
+      "vendored_path": "third_party/reference/transformers/src/transformers/models/llama/modeling_llama.py",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/345b9b1a6a308a1fa6559251eb33ead2211240ac/src/transformers/models/llama/modeling_llama.py",
+      "git_blob_sha": "bd2269ce1606b6d1aff3b8771022703653318993",
+      "sha256": "d9d63a953aa55f6580ca133f118f6e6d464598cfdc521161ff10520d02bb2450",
+      "bytes": 65444,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "official raw source at fixed commit; modeling_llama also matches previously recorded upstream blob bd2269ce1606b6d1aff3b8771022703653318993",
+      "runtime_usage": "read-only reference; not an importable vendored dependency"
+    },
+    {
+      "repository": "huggingface/transformers",
+      "commit": "345b9b1a6a308a1fa6559251eb33ead2211240ac",
+      "tag": "v4.37.2",
+      "path": "src/transformers/cache_utils.py",
+      "vendored_path": "third_party/reference/transformers/src/transformers/cache_utils.py",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/345b9b1a6a308a1fa6559251eb33ead2211240ac/src/transformers/cache_utils.py",
+      "git_blob_sha": "b298a7bdd0f5d6a501fbe474eac03033f8a85c1b",
+      "sha256": "f6d23e509f29669a06a4708cbcc452889b87af6f38b8e0201eb76a958c2d0f4c",
+      "bytes": 15075,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "official raw source at fixed commit; modeling_llama also matches previously recorded upstream blob bd2269ce1606b6d1aff3b8771022703653318993",
+      "runtime_usage": "read-only reference; not an importable vendored dependency"
+    },
+    {
+      "repository": "huggingface/transformers",
+      "commit": "345b9b1a6a308a1fa6559251eb33ead2211240ac",
+      "tag": "v4.37.2",
+      "path": "LICENSE",
+      "vendored_path": "third_party/reference/transformers/LICENSE",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/345b9b1a6a308a1fa6559251eb33ead2211240ac/LICENSE",
+      "git_blob_sha": "68b7d66c97d66c58de883ed0c451af2b3183e6f3",
+      "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+      "bytes": 11418,
+      "license": "Apache-2.0",
+      "modification": "none",
+      "acquisition": "official raw source at fixed commit; modeling_llama also matches previously recorded upstream blob bd2269ce1606b6d1aff3b8771022703653318993",
+      "runtime_usage": "read-only reference; not an importable vendored dependency"
+    }
+  ],
+  "inspected_not_vendored": [
+    {
+      "repository": "LukieLuu/RoRA",
+      "commit": "abf6a7e6bb60a5590402f16cc589f00502e8903f",
+      "path": "rora/patch.py",
+      "git_blob_sha": "51150e922e0248ef007ae63682437ecc41569b6f",
+      "url": "https://github.com/LukieLuu/RoRA/blob/abf6a7e6bb60a5590402f16cc589f00502e8903f/rora/patch.py",
+      "license": "Apache-2.0",
+      "license_git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "location": "_rora_aar_mask_from_score_vectorized, lines 223-248",
+      "finding": "Official code contains Top-M anchors followed by square max_pool2d dilation. Non-square N returns anchors without dilation. No connected-component regional quotas or this project quantity-aware mechanism in this helper.",
+      "reuse": "Algorithm/source reference only; no RoRA file copied or imported"
+    }
+  ],
+  "reuse_boundary": {
+    "unchanged_runtime": "AgilePruner/LLaVA architecture, CLIP tower, projector builder, tokenizer image constants, image utilities and conversation template",
+    "official_agile64": "llava_arch.effective_rank and select_diverse_tokens_by_attention_and_distance remain unchanged and available for the baseline",
+    "local_implementation": "Question-only score extraction, mid-layer one-time gather/cache integration, AAR connected components and budget allocation, local group/count-aware selection are project integration or reimplementation; do not call them official AgilePruner or RoRA implementation",
+    "transformers": "Runtime calls installed transformers 4.37.2; the two source files here are read-only references, not a dependency installation"
+  },
+  "audit_actions": {
+    "project_imported": false,
+    "model_executed": false,
+    "dependencies_installed": false,
+    "models_downloaded": false,
+    "data_downloaded": false,
+    "source_fingerprint_verification": true
+  }
+}
